@@ -1,8 +1,8 @@
 # GD-6 — Flappy Bird (One Button Game)
 
 **Лабораторна робота GD-6**  
-**Студент:** Dibrivnyi  
-**Гілка:** `GD-6-dibrivnyi-FlappyBirds`  
+**Студент:** Bozhko  
+**Гілка:** `GD-6-Bozhko-FlappyBirds`  
 **Движок:** Unity 6.3 LTS
 
 ## Опис гри
